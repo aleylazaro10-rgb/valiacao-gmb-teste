@@ -1,0 +1,21 @@
+const empresas = {
+  "academia-fit": {
+    nome: "Academia Fit & Strong",
+    logo: "logo-academia-fit.png",           // ← nome exato do arquivo
+    linkGoogle: "https://g.page/r/SEU_LINK_AQUI/review",
+    whatsapp: "5511999999999",
+    instagram: "https://instagram.com/academiafit"
+  },
+  "clinica-dental": {
+    nome: "Clínica Dental Sorriso",
+    logo: "logo-clinica-dental.png",
+    linkGoogle: "https://g.page/r/OUTRO_LINK/review",
+    whatsapp: "55319988887777"
+  }
+  // Adicione quantas quiser
+};
+
+// Depois de pegar o config:
+const logoElement = document.getElementById('logo-empresa');
+logoElement.src = config.logo || 'logo-padrao.png';  // se não tiver logo, usa uma padrão
+logoElement.alt = config.nome;
